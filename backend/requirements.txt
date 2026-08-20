@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+pydantic>=2.10
+python-dotenv>=1.0
+httpx>=0.28
+
+langchain>=1.0
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0
+langchain-google-genai>=2.1
+langchain-tavily>=0.2
+
+# Enables `langgraph dev` for local LangGraph Studio development.
+langgraph-cli[inmem]>=0.3

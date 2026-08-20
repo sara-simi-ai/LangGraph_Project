@@ -1,0 +1,9 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "ted_studio": "./studio/talk_graph.py:talk_graph",
+    "podcast_studio": "./studio/podcast_graph.py:podcast_graph",
+    "audio_studio": "./studio/audio_graph.py:audio_graph"
+  },
+  "env": ".env"
+}
